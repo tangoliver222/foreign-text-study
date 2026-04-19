@@ -1,0 +1,9 @@
+{
+  "name": "foreign-text-study",
+  "description": "A foreign language learning assistant that helps analyze English and Italian texts, extract vocabulary based on proficiency level, explain cultural references, and provide deep grammatical and stylistic analysis.",
+  "author": {
+    "name": "Your Name"
+  },
+  "version": "1.0.0",
+  "homepage": "https://github.com/yourusername/foreign-text-study"
+}
